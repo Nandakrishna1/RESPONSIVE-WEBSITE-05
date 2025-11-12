@@ -5,6 +5,8 @@
 It includes a navigation bar with a logo, navigation links, a contact button, and a hero section featuring a bold headline, description, and an image.
 The layout automatically adjusts for different screen sizes, offering an optimized experience for both desktop and mobile users.
 
+[live at](https://nandakrishna1.github.io/RESPONSIVE-WEBSITE-05/)
+
 ## 🎨 Features
 
 - Responsive Design: Adapts seamlessly across desktop and mobile viewports using Tailwind CSS’s responsive classes.
